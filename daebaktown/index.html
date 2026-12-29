@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#101936">
+  <title>Daebak Town · 대박타운</title>
+  <meta name="description" content="Practice Korean in everyday conversations with Daebak Town. Find support, the privacy policy and terms in English and Korean.">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh;
+      display: grid; place-items: center;
+      background: radial-gradient(ellipse at top, #233e79, #101936 55%, #0b1226);
+      font: 1rem/1.6 system-ui, sans-serif; color: #fff4dc;
+    }
+    main { width: min(100%, 43rem); padding: clamp(1rem, 4vw, 2rem); }
+    img { display: block; width: 100%; height: auto; border-radius: 1.25rem; }
+    h1 { font-size: clamp(1.4rem, 4.5vw, 1.85rem); line-height: 1.25; margin: 1.55rem 0 .55rem; letter-spacing: -.03em; }
+    h1 span { font-size: .76em; color: #ffda89; margin-left: .3em; }
+    p { margin: .4rem 0; text-wrap: pretty; }
+    p:lang(ko) { color: #cbd5eb; word-break: keep-all; font-size: .96rem; }
+    nav { display: grid; gap: .7rem; margin: 1.5rem 0; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+      background: #1d2c50; border: 1px solid #3b4b6c; border-radius: 1rem; }
+    a { color: #ffe09b; text-underline-offset: .23em; }
+    .row a { display: flex; align-items: center; justify-content: center; text-align: center;
+      min-height: 3.5rem; padding: .8rem .25rem; font-size: clamp(.84rem, 3.7vw, 1rem);
+      font-weight: 650; text-decoration: none; border-radius: .95rem; }
+    .row a:lang(ko) { color: #fff4dc; position: relative; }
+    .row a:lang(ko)::before { content: ""; position: absolute; left: 0; height: 1.3rem; width: 1px; background: #526183; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #ffcd63; outline-offset: 2px; }
+    footer { display: flex; flex-wrap: wrap; gap: .2rem .65rem; justify-content: center; color: #cbd5eb; font-size: .92rem; }
+    footer a { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="daebak-town.png" width="1024" height="500" alt="Step into Korea. Speak Korean. Ssok holds a passport overlooking Seoul at dusk.">
+    <h1>Daebak Town <span lang="ko">대박타운</span></h1>
+    <p>Order a coffee, catch a taxi or meet friends in Hongdae. Listen to each question, say your reply in Korean and save useful phrases for later.</p>
+    <p lang="ko">카페에서 주문하고, 택시를 타고, 홍대에서 친구를 만나 보세요. 상대방의 말을 듣고 한국어로 직접 답하며, 기억하고 싶은 표현은 학습 노트에 저장할 수 있어요.</p>
+    <nav aria-label="Policies and terms / 이용 안내">
+      <div class="row">
+        <a href="privacy-policy.html#en" hreflang="en">Privacy Policy</a>
+        <a href="privacy-policy.html#ko" lang="ko" hreflang="ko">개인정보처리방침</a>
+      </div>
+      <div class="row">
+        <a href="terms-of-service.html#en" hreflang="en">Terms of Service</a>
+        <a href="terms-of-service.html#ko" lang="ko" hreflang="ko">이용약관</a>
+      </div>
+    </nav>
+    <footer>
+      <span>Contact · <span lang="ko">문의</span></span>
+      <a href="mailto:daebak.playmi@gmail.com">daebak.playmi@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
